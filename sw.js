@@ -1,4 +1,4 @@
-const CACHE='pyquest-studio-mobile-v1';
+const CACHE='pyquest-studio-mobile-v2';
 const ASSETS=[
  './index.html','./style.css','./polish.css','./studio.css','./mobile.css',
  './courses.js','./app.js','./walkthrough.js','./voice.js','./notes.js',
